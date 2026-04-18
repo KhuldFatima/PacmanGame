@@ -9,7 +9,7 @@ The files contain the different JAVA classes of the project:
 -GameBoard.java (maza and logic)
 -Pacman.java, Ghost.java,  Food.java (game objects)
 
-**To run the Code**
+**To run the Code:**
 Run PacmanGame.java in IntelliJ.
 
 Lab Report is also attached.

@@ -12,4 +12,4 @@ The files contain the different JAVA classes of the project:
 **To run the Code:**
 Run PacmanGame.java in IntelliJ.
 
-Lab Report is also attached.
+Lab Report is also attached along with the architecural diagram.
